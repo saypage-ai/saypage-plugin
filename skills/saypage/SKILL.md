@@ -59,9 +59,11 @@ for in the draft, then publish once.
 `none`), Saypage only reads: the user's posts and their insights. Comments (reading them
 too), posting, pages, uploads and automations are refused. Do not try to build any of it
 on Free: say plainly, once, what the user's idea would do for them and that it comes with
-a plan. What a Free account already has (after a plan ended) can still be listed, paused,
-unpublished and deleted, and a home page already online stays online as it is.
-On **Connector** (`connector`), comments, posting and pages work, pages can be drafted and
+a plan. The plans on sale are Creator and Premium. What a Free account already has (after
+a plan ended) can still be listed, paused, unpublished and deleted, and a home page already
+online stays online as it is.
+On **Connector** (`connector`, kept by its existing subscribers and no longer offered: never
+suggest it), comments, posting and pages work, pages can be drafted and
 previewed, and one page goes online, the home page (path /, the address for their
 Instagram bio). Every other page and every automation come with Creator or Premium. When
 a Connector user wants another page or an automation, build it all the same (the page

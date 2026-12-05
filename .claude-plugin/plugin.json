@@ -1,7 +1,7 @@
 {
   "name": "saypage",
   "displayName": "Saypage",
-  "version": "1.0.18",
+  "version": "1.0.19",
   "description": "Build and host web pages (link in bio, menus, guides, recipe pages) on your own saypage.page address, send them by Instagram DM to followers who comment a keyword, manage your Instagram comments, posts and insights from the conversation, write Reels, captions, carousels and weekly content calendars, turn a Reel's views into customers with a page, a keyword DM and a review of each step, and get paid by brands with a media kit page built from your real numbers.",
   "author": {
     "name": "Saypage",
@@ -24,7 +24,7 @@
     "media-kit",
     "brand-deals"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://saypage.ai/docs",
   "supportUrl": "https://saypage.ai/support",
   "privacyPolicyUrl": "https://saypage.ai/privacy",
