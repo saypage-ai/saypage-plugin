@@ -50,9 +50,7 @@
           "Show me the latest comments on my Instagram posts.",
           "DM a link to everyone who comments a keyword under my last post."
         ],
-        "brandColor": "#E02F8B",
-        "composerIcon": "./assets/icon.png",
-        "logo": "./assets/icon.png"
+        "brandColor": "#E02F8B"
       },
       "review": {
         "test_cases": {

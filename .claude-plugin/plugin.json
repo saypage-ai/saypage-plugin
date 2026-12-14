@@ -24,7 +24,6 @@
     "media-kit",
     "brand-deals"
   ],
-  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://saypage.ai/docs",
   "supportUrl": "https://saypage.ai/support",
   "privacyPolicyUrl": "https://saypage.ai/privacy",
